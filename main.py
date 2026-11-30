@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Entry point for the make.fun news-image-20261129 bounty.
+"""Entry program for make.fun news-image-20261129.
 
-Stdlib-only: the grader's Python has no third-party packages, so this file
-only copies the pre-built entry.png (bundled alongside it) to /output.
-The image itself was drawn locally by build_image.py (Pillow).
+Sunday 29 November 2026 - the world in one day, 36 stories.
+Copies the bundled entry.png to /output/entry.png.
+Standard library only: no Pillow, no network.
 """
 import os
 import shutil
