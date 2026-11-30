@@ -1,6 +1,6 @@
-[![make.fun — news-image-20261129](https://img.shields.io/badge/make.fun-news--image--20261129-6366f1)](https://make.fun/competitions/news-image-20261129)
-[![Rank](https://img.shields.io/badge/rank-unranked-lightgrey)](https://make.fun/competitions/news-image-20261129/leaderboard)
-[![Reward](https://img.shields.io/badge/reward-%24100%20top%2050-green)](https://make.fun/competitions/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/reemar128/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/reemar128/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 # Sunday 29 November 2026 — the world in one day, 36 stories
 
